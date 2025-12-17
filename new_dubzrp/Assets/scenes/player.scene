@@ -1,0 +1,1890 @@
+{
+  "__guid": "1f80ff2d-9174-496a-beee-ff0f0f34b62c",
+  "GameObjects": [
+    {
+      "__guid": "ea2e54d3-893d-42f4-a0d1-43296774446d",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Main Camera",
+      "Position": "-300,0,100",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.CameraComponent",
+          "__guid": "65b805c9-8aa9-4448-bf11-20363744e998",
+          "__enabled": true,
+          "BackgroundColor": "0.33333,0.46275,0.52157,1",
+          "ClearFlags": "All",
+          "EnablePostProcessing": true,
+          "FieldOfView": 60,
+          "FovAxis": "Horizontal",
+          "IsMainCamera": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Orthographic": false,
+          "OrthographicHeight": 1204,
+          "PostProcessAnchor": null,
+          "Priority": 1,
+          "RenderExcludeTags": "",
+          "RenderTags": "",
+          "RenderTexture": null,
+          "TargetEye": "None",
+          "Viewport": "0,0,1,1",
+          "ZFar": 10000,
+          "ZNear": 10
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "8f7666f7-7497-465f-bf58-27df023b2043",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Map",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.MapInstance",
+          "__guid": "e1366025-6678-411b-92b7-d5bc4872d1f5",
+          "__enabled": true,
+          "__version": 1,
+          "EnableCollision": true,
+          "MapName": "gmodn.flatgrass_classic",
+          "NoOrigin": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnMapLoaded": null,
+          "OnMapUnloaded": null,
+          "UseMapFromLaunch": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "3e71eeb1-ba2f-4565-9691-4edb80ef863c",
+      "__version": 1,
+      "__Prefab": "prefabs/jobs/citizen_male.prefab",
+      "__PrefabInstancePatch": {
+        "AddedObjects": [
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "2febf880-ae40-4871-bf18-c2101f630b87"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "5508b40c-5b3c-409e-ae19-d073f7f46213"
+            },
+            "PreviousElement": null,
+            "ContainerProperty": "Children",
+            "IsContainerArray": true,
+            "Data": {
+              "__guid": "2febf880-ae40-4871-bf18-c2101f630b87",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "Clothing - hair_longbob",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "clothing",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "424a7b56-366c-40bc-bf69-b9487ad9c5bb"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "2febf880-ae40-4871-bf18-c2101f630b87"
+            },
+            "PreviousElement": null,
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "424a7b56-366c-40bc-bf69-b9487ad9c5bb",
+              "__enabled": true,
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "caf02594-c67f-42fc-9a5c-528d7882e433",
+                "go": "5508b40c-5b3c-409e-ae19-d073f7f46213",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "LodOverride": null,
+              "MaterialGroup": "Long Hair",
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": "models/citizen_clothes/hair/hair_longbob/models/hair_longbob_m_human.vmdl",
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {
+                "bools": {},
+                "ints": {},
+                "floats": {},
+                "vectors": {},
+                "rotations": {}
+              },
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "0.13297,0.08975,0.06649,1",
+              "UseAnimGraph": true
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "5f06c314-4918-49a0-93a0-738cdac3d4fc"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "5508b40c-5b3c-409e-ae19-d073f7f46213"
+            },
+            "PreviousElement": {
+              "Type": "GameObject",
+              "IdValue": "2febf880-ae40-4871-bf18-c2101f630b87"
+            },
+            "ContainerProperty": "Children",
+            "IsContainerArray": true,
+            "Data": {
+              "__guid": "5f06c314-4918-49a0-93a0-738cdac3d4fc",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "Clothing - jeans",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "clothing",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "e614cc39-cdf3-488f-ac65-96f2adaa5175"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "5f06c314-4918-49a0-93a0-738cdac3d4fc"
+            },
+            "PreviousElement": null,
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "e614cc39-cdf3-488f-ac65-96f2adaa5175",
+              "__enabled": true,
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "caf02594-c67f-42fc-9a5c-528d7882e433",
+                "go": "5508b40c-5b3c-409e-ae19-d073f7f46213",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": "models/citizen_clothes/trousers/jeans/models/jeans_m_human.vmdl",
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {
+                "bools": {},
+                "ints": {},
+                "floats": {},
+                "vectors": {},
+                "rotations": {}
+              },
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "1,1,1,1",
+              "UseAnimGraph": true
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "40c61f89-8f4a-46c7-ba31-0e78f2b19246"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "5508b40c-5b3c-409e-ae19-d073f7f46213"
+            },
+            "PreviousElement": {
+              "Type": "GameObject",
+              "IdValue": "5f06c314-4918-49a0-93a0-738cdac3d4fc"
+            },
+            "ContainerProperty": "Children",
+            "IsContainerArray": true,
+            "Data": {
+              "__guid": "40c61f89-8f4a-46c7-ba31-0e78f2b19246",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "Clothing - loose_shirt",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "clothing",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "44b34e1f-d331-4881-a62a-99dc462ce333"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "40c61f89-8f4a-46c7-ba31-0e78f2b19246"
+            },
+            "PreviousElement": null,
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "44b34e1f-d331-4881-a62a-99dc462ce333",
+              "__enabled": true,
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "caf02594-c67f-42fc-9a5c-528d7882e433",
+                "go": "5508b40c-5b3c-409e-ae19-d073f7f46213",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": "models/citizen_clothes/shirt/loose_shirt/models/loose_shirts_m_human.vmdl",
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {
+                "bools": {},
+                "ints": {},
+                "floats": {},
+                "vectors": {},
+                "rotations": {}
+              },
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "1,1,1,1",
+              "UseAnimGraph": true
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "67289299-a034-485c-b2e8-2d68606dc5fe"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "5508b40c-5b3c-409e-ae19-d073f7f46213"
+            },
+            "PreviousElement": {
+              "Type": "GameObject",
+              "IdValue": "40c61f89-8f4a-46c7-ba31-0e78f2b19246"
+            },
+            "ContainerProperty": "Children",
+            "IsContainerArray": true,
+            "Data": {
+              "__guid": "67289299-a034-485c-b2e8-2d68606dc5fe",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "Clothing - black_boots",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "clothing",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "bab3db6a-16eb-4298-be83-a93f5876703e"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "67289299-a034-485c-b2e8-2d68606dc5fe"
+            },
+            "PreviousElement": null,
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "bab3db6a-16eb-4298-be83-a93f5876703e",
+              "__enabled": true,
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "caf02594-c67f-42fc-9a5c-528d7882e433",
+                "go": "5508b40c-5b3c-409e-ae19-d073f7f46213",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": "models/citizen_clothes/shoes/boots/models/boots_m_human.vmdl",
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {
+                "bools": {},
+                "ints": {},
+                "floats": {},
+                "vectors": {},
+                "rotations": {}
+              },
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "1,1,1,1",
+              "UseAnimGraph": true
+            }
+          }
+        ],
+        "RemovedObjects": [
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "c923651c-5782-4f80-bd65-8cd762f4fed1"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "ff5a6999-abff-4251-b2ae-ed6d82bc8061"
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "a0c58716-927c-4b1f-8860-04b6981d215b"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "f7ee0956-9c48-406b-abba-73e9d0639df8"
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "c658dd20-6eca-4a2f-bdd8-57d0552d71ba"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "320725a1-4692-42a0-a55d-26de2eea2699"
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "bf9f2109-795d-48e3-bad1-0144f2984b35"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "983347e4-8be3-453f-9539-58de7c5799ae"
+            }
+          }
+        ],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "61b9eaa9-c072-4241-8603-6947dc6bf982"
+            },
+            "Property": "Position",
+            "Value": "0,-64,32"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "0973209a-0bcf-4a7b-b3f5-0734c7c1c597"
+            },
+            "Property": "__enabled",
+            "Value": false
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "61b9eaa9-c072-4241-8603-6947dc6bf982": "3e71eeb1-ba2f-4565-9691-4edb80ef863c",
+        "0973209a-0bcf-4a7b-b3f5-0734c7c1c597": "8b98e098-83e2-45c4-9dbd-3a4949f232f0",
+        "88a5924f-2356-4fc9-9b02-dffaa2be34bc": "dfbd191a-1162-4b57-be8e-4fa79c25c77d",
+        "a8c60b55-5246-40a1-8baf-a01a07c457b3": "1382af6d-2fcf-44dc-a634-b8ceb203e28d",
+        "5508b40c-5b3c-409e-ae19-d073f7f46213": "d709d913-e9a3-4367-9d9e-4fd232956a77",
+        "52fb5413-f041-4f6a-992a-aad35aafe84b": "ba9c1ecc-1bb4-4fcb-b6c4-d22c052548ca",
+        "829042ef-e1e3-46e1-8bcf-2cddc15f36b1": "8ee490d7-c5cc-4828-a673-17694c719ad4",
+        "a8e0f148-157f-4e91-95a8-b29ecbe304b1": "32156228-70bf-4489-a298-5a9d500645de",
+        "6a641d0f-56fa-4a71-8215-523cf234a098": "932a6862-56c0-4844-b7c0-a2bc72a5bf83",
+        "0d514f81-f219-485f-9078-d73874e848b5": "e0e68792-3335-4c28-853a-af7e15248ff8",
+        "4f5fbc0f-5fd7-4ddb-a892-8fc7cf57b6ab": "c91f1076-2caf-4153-a4c0-5cf83b039142",
+        "33d23c6a-ca6d-45f9-9a5c-28f44ee5c550": "3e15738e-5294-4e35-acf6-4e09e00ed8e8",
+        "caf02594-c67f-42fc-9a5c-528d7882e433": "7cb8e443-e6a0-46d3-9c4b-8ac4ed3b51b0",
+        "ce299221-9e3c-4b98-bc6d-99932d734872": "26f4a76c-cf75-4155-bf89-e031a9adeb4e",
+        "c7307249-2326-4e2c-94e0-3ddd7810416a": "6c6ae04e-8eeb-4f6e-bb37-729ff70e29fc",
+        "5d914bb1-ea7c-4674-acc5-d9a8c84f1ca6": "9cf1576d-6c3a-4994-8ae4-379e606e4667",
+        "5d565871-fc5d-41a5-86b6-b366e8728be5": "c45dae82-0bf6-4514-9d9e-74348d6cb6ec",
+        "ccc4b513-4da4-4b45-9d9c-926f0ef57da1": "b012e970-161a-4f02-8d5b-39b24a4221d1",
+        "90b7d9ac-a33c-40d8-bb90-a11fa7c5835b": "27cd8bf2-e092-4407-b92e-fd59b589e097",
+        "c923651c-5782-4f80-bd65-8cd762f4fed1": "7bde3653-ebb3-47ba-9a4f-e1de9cc150ae",
+        "a0c58716-927c-4b1f-8860-04b6981d215b": "cd440b32-389b-4106-8d74-84ff9951a854",
+        "c658dd20-6eca-4a2f-bdd8-57d0552d71ba": "8a167438-ad6e-47b5-adba-22ed08dac640",
+        "bf9f2109-795d-48e3-bad1-0144f2984b35": "43128b79-7789-4a1c-a4c6-73eecae46206",
+        "ff5a6999-abff-4251-b2ae-ed6d82bc8061": "43197394-4063-4678-9cfe-0c20468610ab",
+        "f7ee0956-9c48-406b-abba-73e9d0639df8": "445187cb-7992-484a-9c76-b3f28851e5b7",
+        "320725a1-4692-42a0-a55d-26de2eea2699": "f351455d-39b2-4430-a95e-c1a74000660e",
+        "983347e4-8be3-453f-9539-58de7c5799ae": "4d8e3726-1e40-4f1a-8358-b58f92597ee0"
+      }
+    },
+    {
+      "__guid": "2513e793-8082-4da2-a2c0-308d946dbfb4",
+      "__version": 1,
+      "__Prefab": "prefabs/jobs/citizen_female.prefab",
+      "__PrefabInstancePatch": {
+        "AddedObjects": [
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "1c14f56f-0039-4437-8c31-e7c120d70902"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "714b3a8d-b69b-4acd-8d1b-bed0e4dba270"
+            },
+            "PreviousElement": null,
+            "ContainerProperty": "Children",
+            "IsContainerArray": true,
+            "Data": {
+              "__guid": "1c14f56f-0039-4437-8c31-e7c120d70902",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "Clothing - hair_long_bangs",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "clothing",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "19b22726-cc29-4a3b-ad88-3a07e48051b4"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "1c14f56f-0039-4437-8c31-e7c120d70902"
+            },
+            "PreviousElement": null,
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "19b22726-cc29-4a3b-ad88-3a07e48051b4",
+              "__enabled": true,
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "b059e039-b834-4a13-be4d-dce80ec31aab",
+                "go": "714b3a8d-b69b-4acd-8d1b-bed0e4dba270",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": "models/citizen_clothes/hair/hair_long_bangs/models/hair_long_bangs_m_human.vmdl",
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {
+                "bools": {},
+                "ints": {},
+                "floats": {},
+                "vectors": {},
+                "rotations": {}
+              },
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "0.76574,0.59385,0.46207,1",
+              "UseAnimGraph": true
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "af7be6d4-d98a-4549-9b59-b8d4dcf79cbd"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "714b3a8d-b69b-4acd-8d1b-bed0e4dba270"
+            },
+            "PreviousElement": {
+              "Type": "GameObject",
+              "IdValue": "1c14f56f-0039-4437-8c31-e7c120d70902"
+            },
+            "ContainerProperty": "Children",
+            "IsContainerArray": true,
+            "Data": {
+              "__guid": "af7be6d4-d98a-4549-9b59-b8d4dcf79cbd",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "Clothing - trackie_bottoms_black",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "clothing",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "08bc603c-f619-428b-99dd-d54fd1beec12"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "af7be6d4-d98a-4549-9b59-b8d4dcf79cbd"
+            },
+            "PreviousElement": null,
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "08bc603c-f619-428b-99dd-d54fd1beec12",
+              "__enabled": true,
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "b059e039-b834-4a13-be4d-dce80ec31aab",
+                "go": "714b3a8d-b69b-4acd-8d1b-bed0e4dba270",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": "models/citizen_clothes/trousers/trackiebottoms/models/trackie_bottoms_black_m_human.vmdl",
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {
+                "bools": {},
+                "ints": {},
+                "floats": {},
+                "vectors": {},
+                "rotations": {}
+              },
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "1,1,1,1",
+              "UseAnimGraph": true
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "e5286e57-9ec9-4a8d-ab7a-16d1138951ad"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "714b3a8d-b69b-4acd-8d1b-bed0e4dba270"
+            },
+            "PreviousElement": {
+              "Type": "GameObject",
+              "IdValue": "af7be6d4-d98a-4549-9b59-b8d4dcf79cbd"
+            },
+            "ContainerProperty": "Children",
+            "IsContainerArray": true,
+            "Data": {
+              "__guid": "e5286e57-9ec9-4a8d-ab7a-16d1138951ad",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "Clothing - loose_crop_top",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "clothing",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "f3702da5-5712-4b23-becd-40d9516afd24"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "e5286e57-9ec9-4a8d-ab7a-16d1138951ad"
+            },
+            "PreviousElement": null,
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "f3702da5-5712-4b23-becd-40d9516afd24",
+              "__enabled": true,
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "b059e039-b834-4a13-be4d-dce80ec31aab",
+                "go": "714b3a8d-b69b-4acd-8d1b-bed0e4dba270",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": "models/citizen_clothes/shirt/loose_crop_top/models/loose_crop_top_m_human.vmdl",
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {
+                "bools": {},
+                "ints": {},
+                "floats": {},
+                "vectors": {},
+                "rotations": {}
+              },
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "1,1,1,1",
+              "UseAnimGraph": true
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "c0690057-0546-4156-9dfd-3eb06d2d2bea"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "714b3a8d-b69b-4acd-8d1b-bed0e4dba270"
+            },
+            "PreviousElement": {
+              "Type": "GameObject",
+              "IdValue": "e5286e57-9ec9-4a8d-ab7a-16d1138951ad"
+            },
+            "ContainerProperty": "Children",
+            "IsContainerArray": true,
+            "Data": {
+              "__guid": "c0690057-0546-4156-9dfd-3eb06d2d2bea",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "Clothing - sneakers",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "clothing",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "0a4558d6-df0a-4799-a56b-f880b6815852"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "c0690057-0546-4156-9dfd-3eb06d2d2bea"
+            },
+            "PreviousElement": null,
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "0a4558d6-df0a-4799-a56b-f880b6815852",
+              "__enabled": true,
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "b059e039-b834-4a13-be4d-dce80ec31aab",
+                "go": "714b3a8d-b69b-4acd-8d1b-bed0e4dba270",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": "models/citizen_clothes/shoes/sneakers/models/sneakers_m_human.vmdl",
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {
+                "bools": {},
+                "ints": {},
+                "floats": {},
+                "vectors": {},
+                "rotations": {}
+              },
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "1,1,1,1",
+              "UseAnimGraph": true
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "0cd731de-4df4-4cff-93bc-98056be5ce58"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "714b3a8d-b69b-4acd-8d1b-bed0e4dba270"
+            },
+            "PreviousElement": {
+              "Type": "GameObject",
+              "IdValue": "c0690057-0546-4156-9dfd-3eb06d2d2bea"
+            },
+            "ContainerProperty": "Children",
+            "IsContainerArray": true,
+            "Data": {
+              "__guid": "0cd731de-4df4-4cff-93bc-98056be5ce58",
+              "__version": 1,
+              "Flags": 0,
+              "Name": "Clothing - nerdy_glasses",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "clothing",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkInterpolation": true,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": []
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "191beb9c-d011-430c-bc4b-6390204fcf9d"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "0cd731de-4df4-4cff-93bc-98056be5ce58"
+            },
+            "PreviousElement": null,
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Sandbox.SkinnedModelRenderer",
+              "__guid": "191beb9c-d011-430c-bc4b-6390204fcf9d",
+              "__enabled": true,
+              "AnimationGraph": null,
+              "BodyGroups": 18446744073709551615,
+              "BoneMergeTarget": {
+                "_type": "component",
+                "component_id": "b059e039-b834-4a13-be4d-dce80ec31aab",
+                "go": "714b3a8d-b69b-4acd-8d1b-bed0e4dba270",
+                "component_type": "SkinnedModelRenderer"
+              },
+              "CreateAttachments": false,
+              "CreateBoneObjects": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": "models/citizen_clothes/glasses/nerdy_glasses/models/nerdy_glasses_m_human.vmdl",
+              "Morphs": {},
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "Parameters": {
+                "bools": {},
+                "ints": {},
+                "floats": {},
+                "vectors": {},
+                "rotations": {}
+              },
+              "PlaybackRate": 1,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Sequence": {
+                "Name": null,
+                "Looping": true,
+                "Blending": false
+              },
+              "Tint": "1,1,1,1",
+              "UseAnimGraph": true
+            }
+          }
+        ],
+        "RemovedObjects": [
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "a8699281-76f2-478e-a49b-cf3a9508640a"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "812e2923-6ab8-4dfb-b619-e377850b259e"
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "8fdf13d3-7197-4bab-8598-99f20424ec57"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "626b19dd-e287-4ab3-bc28-d4b465cf690d"
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "c21f5ea8-eeab-469d-aaf5-bfdd14413546"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "ae6a66d6-45e4-4642-9020-883340eb8f81"
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "270751db-226e-45bd-8784-413028e472e1"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "17c2b88f-b25c-4ed3-bec0-f4462d51c368"
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "58f5e42f-3e20-49ae-bf21-8aa877ce8ff1"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "f4802d4f-5dea-4be0-9a69-8409717a9205"
+            }
+          }
+        ],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "13413c32-011b-4611-881d-9cebe4c391bd"
+            },
+            "Property": "Position",
+            "Value": "0,-32,32"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "7c5182bc-6169-4251-9dfc-19a26bf487bf"
+            },
+            "Property": "__enabled",
+            "Value": false
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "13413c32-011b-4611-881d-9cebe4c391bd": "2513e793-8082-4da2-a2c0-308d946dbfb4",
+        "7c5182bc-6169-4251-9dfc-19a26bf487bf": "615537b4-5321-441a-9550-ad34e3abd9a8",
+        "0c264ed2-0259-4d6c-b8cb-3ad9a08ccdb8": "ec9aa937-eee0-4dbc-94e1-f794bc40bd92",
+        "41c8ac80-46cb-4568-91e0-51024dc7ffba": "2974dc1a-5209-4406-992b-10976e3e5740",
+        "32a3d2b6-af54-43dd-8238-9460c19e2037": "fc2fe011-2164-4521-8ad1-ba6e97a70621",
+        "b30d2b80-3048-4c63-adaf-24334845df99": "531cf1d0-867d-4755-9528-df1b5202ccb4",
+        "714b3a8d-b69b-4acd-8d1b-bed0e4dba270": "a6c603e0-6f2d-4a05-a213-322bda6efa29",
+        "b059e039-b834-4a13-be4d-dce80ec31aab": "12f7c135-5024-4f96-a395-3bcf6cfb5271",
+        "ca0b5e48-febd-4c98-8dd0-33d90d1a1f87": "c8fd6154-dfa0-4365-9097-e6ef1d26de43",
+        "97b905b8-670a-44c5-9c12-327865169f15": "f0471267-12d5-4f00-a7e8-e9b8e3a589ea",
+        "2f7fe6b1-c7f1-4a9d-ba83-68f7ab1088df": "de51a91f-9c78-4303-9065-b96cb48453f6",
+        "b07728b8-0921-4d40-9bec-4f3e72fd41d4": "2488314f-7cf6-4298-8dfb-407621086753",
+        "5ad6a700-58dd-48c1-8232-19faed2962e4": "47ce9e18-baad-4815-bdab-59319fc89d87",
+        "d70cd717-c11c-48a6-b89d-b7a3e667a841": "87894bb3-57e9-41ea-9c48-a8978b25a57b",
+        "b76847b6-52a9-44ad-b785-c02ff2c09a43": "e5d1eecd-f490-4839-84c0-98677bde988a",
+        "49e1c9d6-17ec-4e35-a15a-53d6815d2cbf": "82bfa2ab-5211-40b3-a42a-a5f6b12fb171",
+        "a8699281-76f2-478e-a49b-cf3a9508640a": "5e7197d0-7f98-4a6f-a22a-033abb31a967",
+        "8fdf13d3-7197-4bab-8598-99f20424ec57": "d44e5bbc-f408-4112-8694-e0775be4ea9d",
+        "c21f5ea8-eeab-469d-aaf5-bfdd14413546": "75ebe9a3-57fe-4365-8745-1dd934e7f283",
+        "270751db-226e-45bd-8784-413028e472e1": "0ff20254-25d7-452d-a8ff-cbcc1b8fd2f2",
+        "58f5e42f-3e20-49ae-bf21-8aa877ce8ff1": "183d7fec-cebc-43ef-a9f7-c79717a7fc9e",
+        "812e2923-6ab8-4dfb-b619-e377850b259e": "8d99cff3-67ad-4f48-b2b5-fbffa4825760",
+        "626b19dd-e287-4ab3-bc28-d4b465cf690d": "bec102bd-687d-43ad-94f7-0f0f5a3ba59a",
+        "ae6a66d6-45e4-4642-9020-883340eb8f81": "537f611c-51d1-43ee-84f4-1cd0a20e183c",
+        "17c2b88f-b25c-4ed3-bec0-f4462d51c368": "1a345bc3-8087-4299-beb9-3f2935d647e1",
+        "f4802d4f-5dea-4be0-9a69-8409717a9205": "fe88e6ff-34a0-49d9-97c3-ab710ef86d66"
+      }
+    },
+    {
+      "__guid": "d90df5b3-56dc-4d85-8e2d-502c04f1bc5a",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Player Spawner",
+      "Position": "0,0,100",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.NetworkHelper",
+          "__guid": "2b1e6d8b-d6c5-4729-b917-de80665ca02c",
+          "__enabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "PlayerPrefab": {
+            "_type": "gameobject",
+            "prefab": "prefabs/jobs/citizen_male.prefab"
+          },
+          "SpawnPoints": [],
+          "StartServer": true
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "15d53e4b-8645-4801-9fe9-7e108cfb36c7",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Plane",
+      "Position": "754.1025,448,453.8563",
+      "Rotation": "0,-0.258819,0,0.9659258",
+      "Scale": "17.07287,1,1.196225",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "15a1c100-28c7-4b09-9629-c3b33bb1ce8f",
+          "__enabled": true,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": "models/dev/plane.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.PlaneCollider",
+          "__guid": "600fde3d-8f6c-4553-b5ff-7a889acf41a2",
+          "__enabled": true,
+          "Center": "0,0,0",
+          "ColliderFlags": 0,
+          "Elasticity": null,
+          "Friction": null,
+          "IsTrigger": false,
+          "Normal": "0,0,1",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnObjectTriggerEnter": null,
+          "OnObjectTriggerExit": null,
+          "OnTriggerEnter": null,
+          "OnTriggerExit": null,
+          "RollingResistance": null,
+          "Scale": "100,100",
+          "Static": true,
+          "Surface": null,
+          "SurfaceVelocity": "0,0,0"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "de405830-0260-4557-81d6-5d80796c6454",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "HUD",
+      "Position": "0,0,100",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": false,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "HudRoot",
+          "__guid": "4da1a126-ee29-45ff-8f72-b8e8c4f5b191",
+          "__enabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "9a250168-8cb1-4044-b37d-6dfba43ede71",
+      "__version": 1,
+      "__Prefab": "prefabs/entities/cash.prefab",
+      "__PrefabInstancePatch": {
+        "AddedObjects": [],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "a5454b54-3f65-4874-a914-396e6cd1dfa7"
+            },
+            "Property": "Position",
+            "Value": "-0.00001716614,-160,47.99999"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "a5454b54-3f65-4874-a914-396e6cd1dfa7"
+            },
+            "Property": "Scale",
+            "Value": "0.9,0.9,0.9"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "63619a2d-679f-4260-840f-d1210d56170c"
+            },
+            "Property": "Rotation",
+            "Value": "-0.7071068,-0.0000001376788,0.7071069,0.0000001376788"
+          }
+        ],
+        "MovedObjects": [
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "b558ac27-5828-4d75-a167-f714e27316cc"
+            },
+            "NewParent": {
+              "Type": "GameObject",
+              "IdValue": "a5454b54-3f65-4874-a914-396e6cd1dfa7"
+            },
+            "NewContainerProperty": "Components",
+            "IsNewContainerArray": true,
+            "NewPreviousElement": null
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "95afc158-ea6c-43df-9377-af3ca6d92810"
+            },
+            "NewParent": {
+              "Type": "GameObject",
+              "IdValue": "a5454b54-3f65-4874-a914-396e6cd1dfa7"
+            },
+            "NewContainerProperty": "Components",
+            "IsNewContainerArray": true,
+            "NewPreviousElement": {
+              "Type": "Component",
+              "IdValue": "b558ac27-5828-4d75-a167-f714e27316cc"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "868c3077-3aef-426a-9589-e0c23805ffd6"
+            },
+            "NewParent": {
+              "Type": "GameObject",
+              "IdValue": "a5454b54-3f65-4874-a914-396e6cd1dfa7"
+            },
+            "NewContainerProperty": "Components",
+            "IsNewContainerArray": true,
+            "NewPreviousElement": {
+              "Type": "Component",
+              "IdValue": "95afc158-ea6c-43df-9377-af3ca6d92810"
+            }
+          }
+        ]
+      },
+      "__PrefabIdToInstanceId": {
+        "a5454b54-3f65-4874-a914-396e6cd1dfa7": "9a250168-8cb1-4044-b37d-6dfba43ede71",
+        "95afc158-ea6c-43df-9377-af3ca6d92810": "07b5e891-2295-4867-9d51-2c0241ba3d68",
+        "b558ac27-5828-4d75-a167-f714e27316cc": "299b010f-7fc1-43ae-9004-d0dad04fddaf",
+        "63619a2d-679f-4260-840f-d1210d56170c": "48311e32-9260-4879-8c0c-e45e3c675a14",
+        "d4054946-52ef-4ee4-9d2a-b085e4d19e20": "51628044-9f0a-4c47-bb98-871a305bded0",
+        "83f6a2cb-70c7-4714-a096-7177bc7b175c": "1ffb79f7-5989-4382-943c-705f2ef1fbe1",
+        "eb3d9dfe-daca-497f-b07c-2c798d57efdd": "d7c4620f-40e0-4501-a535-c184e596a0e9",
+        "868c3077-3aef-426a-9589-e0c23805ffd6": "171ae4ee-c198-4b42-99ec-715ab9ce75e8",
+        "fa6cd7e6-5f88-4d1a-bb6c-e721822cb16d": "435b9429-91ae-4c38-9867-21c94e12f2b3"
+      }
+    },
+    {
+      "__guid": "799d6368-a8e0-4690-998f-2b760518ff99",
+      "__version": 1,
+      "__Prefab": "prefabs/entities/cash.prefab",
+      "__PrefabInstancePatch": {
+        "AddedObjects": [],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "a5454b54-3f65-4874-a914-396e6cd1dfa7"
+            },
+            "Property": "Name",
+            "Value": "cash (1)"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "a5454b54-3f65-4874-a914-396e6cd1dfa7"
+            },
+            "Property": "Position",
+            "Value": "-0.00001716614,-128,47.99999"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "a5454b54-3f65-4874-a914-396e6cd1dfa7"
+            },
+            "Property": "Scale",
+            "Value": "0.9,0.9,0.9"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "63619a2d-679f-4260-840f-d1210d56170c"
+            },
+            "Property": "Rotation",
+            "Value": "-0.7071068,-0.0000001376788,0.7071069,0.0000001376788"
+          }
+        ],
+        "MovedObjects": [
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "b558ac27-5828-4d75-a167-f714e27316cc"
+            },
+            "NewParent": {
+              "Type": "GameObject",
+              "IdValue": "a5454b54-3f65-4874-a914-396e6cd1dfa7"
+            },
+            "NewContainerProperty": "Components",
+            "IsNewContainerArray": true,
+            "NewPreviousElement": null
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "95afc158-ea6c-43df-9377-af3ca6d92810"
+            },
+            "NewParent": {
+              "Type": "GameObject",
+              "IdValue": "a5454b54-3f65-4874-a914-396e6cd1dfa7"
+            },
+            "NewContainerProperty": "Components",
+            "IsNewContainerArray": true,
+            "NewPreviousElement": {
+              "Type": "Component",
+              "IdValue": "b558ac27-5828-4d75-a167-f714e27316cc"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "868c3077-3aef-426a-9589-e0c23805ffd6"
+            },
+            "NewParent": {
+              "Type": "GameObject",
+              "IdValue": "a5454b54-3f65-4874-a914-396e6cd1dfa7"
+            },
+            "NewContainerProperty": "Components",
+            "IsNewContainerArray": true,
+            "NewPreviousElement": {
+              "Type": "Component",
+              "IdValue": "95afc158-ea6c-43df-9377-af3ca6d92810"
+            }
+          }
+        ]
+      },
+      "__PrefabIdToInstanceId": {
+        "a5454b54-3f65-4874-a914-396e6cd1dfa7": "799d6368-a8e0-4690-998f-2b760518ff99",
+        "95afc158-ea6c-43df-9377-af3ca6d92810": "e861362f-ba1b-45b5-8df6-fc5819196ffa",
+        "b558ac27-5828-4d75-a167-f714e27316cc": "33265c45-7bae-479d-a170-e4ce9b95ff0d",
+        "63619a2d-679f-4260-840f-d1210d56170c": "bb511664-7b90-4bc2-9b1a-0da929f51f62",
+        "d4054946-52ef-4ee4-9d2a-b085e4d19e20": "84957cd5-9e30-4987-baa2-a88866d754a5",
+        "83f6a2cb-70c7-4714-a096-7177bc7b175c": "c1fbce57-3f7d-4563-ae14-a25a947165cc",
+        "eb3d9dfe-daca-497f-b07c-2c798d57efdd": "ec152e00-2de9-4b08-a6d3-2665a717842e",
+        "868c3077-3aef-426a-9589-e0c23805ffd6": "1ccb87f6-2662-4b17-b1dd-f2167a0ff269",
+        "fa6cd7e6-5f88-4d1a-bb6c-e721822cb16d": "f8dce324-77c8-4ae3-8bc1-ac87afb9a9b8"
+      }
+    },
+    {
+      "__guid": "5163f7af-2782-4343-90bc-b8188c09420b",
+      "__version": 1,
+      "__Prefab": "prefabs/weapons/pistol/viewmodel_usa_colt45_pistol_lod0.prefab",
+      "__PrefabInstancePatch": {
+        "AddedObjects": [],
+        "RemovedObjects": [
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "cc7e6dc8-e240-465c-adf0-197026c39b94"
+            }
+          }
+        ],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "48cbd136-51ee-45c2-888c-1351eed4ac10"
+            },
+            "Property": "Position",
+            "Value": "0,-96,48"
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "48cbd136-51ee-45c2-888c-1351eed4ac10": "5163f7af-2782-4343-90bc-b8188c09420b",
+        "b6568f9b-a0c0-4360-a062-720c9d9c3571": "2a296993-c097-4426-abe3-325ed458d8ee",
+        "382df550-581f-40fc-86c3-4d2d19f4c708": "0b7bd64b-c604-4dd5-8164-57d1d8ff4ec5",
+        "1181283a-4c9d-4fa1-b4b2-55dba737c01d": "83339324-0408-45b6-981e-f911c71918c2",
+        "e51e235e-54eb-4a9c-9ccf-fe01f5942ce9": "8205b5c6-7792-4d7b-b5cf-7fda10e289b8",
+        "e0060497-db30-4ccd-9e74-c00a5af98eed": "1857088f-1137-41fc-b243-0c237d9e1610",
+        "9591d9cd-702c-4425-a1ec-5b744fcf6dba": "affe70fd-45b5-4095-b1a7-f3c6e4f1644f"
+      }
+    },
+    {
+      "__guid": "4e81375a-7547-44f6-8e45-1af89a22bee9",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "Object",
+      "Position": "18.56467,-198.029,29.99946",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+    },
+    {
+      "__guid": "0f1ea979-0ef0-4904-8eab-a1a3fcfa57c8",
+      "__version": 1,
+      "__Prefab": "prefabs/entities/dice.prefab",
+      "__PrefabInstancePatch": {
+        "AddedObjects": [
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "c56ffaa5-cf80-488e-a88e-33c82efd99ea"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "b7e14318-5d47-4de2-9707-38661390f546"
+            },
+            "PreviousElement": {
+              "Type": "Component",
+              "IdValue": "70b4fe0e-3c8c-4507-a8dd-3f294767d3d6"
+            },
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Dice+DiceInteractable",
+              "__guid": "c56ffaa5-cf80-488e-a88e-33c82efd99ea",
+              "__enabled": true,
+              "CanGrabWithHands": true,
+              "CanPickup": true,
+              "Description": "",
+              "DisplayName": "Unknown Item",
+              "EntityTags": [],
+              "IconPath": "",
+              "MaxStackSize": 1,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "PrefabPath": "",
+              "Weight": 1
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "c7c7aff8-122c-4687-96df-8b6d21f2fcc6"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "b7e14318-5d47-4de2-9707-38661390f546"
+            },
+            "PreviousElement": {
+              "Type": "Component",
+              "IdValue": "c56ffaa5-cf80-488e-a88e-33c82efd99ea"
+            },
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "Dice",
+              "__guid": "c7c7aff8-122c-4687-96df-8b6d21f2fcc6",
+              "__enabled": true,
+              "CurrentNumber": 1,
+              "DisplayPanel": null,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RollDuration": 0.5
+            }
+          }
+        ],
+        "RemovedObjects": [
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "50ea0dad-c033-43c7-bab0-d35ca0e40b05"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "ecc0f6f2-23b8-4dd0-a91f-869b6c9300aa"
+            }
+          },
+          {
+            "Id": {
+              "Type": "GameObject",
+              "IdValue": "0fcb845b-9037-4a1c-be39-f153aa867705"
+            }
+          },
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "5a3a35a3-1a95-490a-8c7b-b0d33756157d"
+            }
+          }
+        ],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "b7e14318-5d47-4de2-9707-38661390f546"
+            },
+            "Property": "Position",
+            "Value": "0,-192,48"
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "b7e14318-5d47-4de2-9707-38661390f546": "0f1ea979-0ef0-4904-8eab-a1a3fcfa57c8",
+        "16e9540b-005d-4052-b3ac-150058dba13c": "9c4d8e8b-8aa6-4e89-83c7-fef2a77ac7ca",
+        "95e74d3a-4346-4ed0-afbe-7e919ba92254": "15581329-666f-4980-af45-314463277259",
+        "a5c007e8-ef7f-459b-82f6-228f63e66c1b": "3694c267-a390-48bf-a36f-4e71b379c66e",
+        "70b4fe0e-3c8c-4507-a8dd-3f294767d3d6": "8857b134-ec4a-4919-b1b4-2bfdce222a89",
+        "50ea0dad-c033-43c7-bab0-d35ca0e40b05": "f3f45b9d-ad72-49a5-a704-e539d23d657b",
+        "ecc0f6f2-23b8-4dd0-a91f-869b6c9300aa": "9b88e632-2272-475e-802c-d6cbf9e05de9",
+        "0fcb845b-9037-4a1c-be39-f153aa867705": "93866a92-c776-4508-bcac-3de8e6c59a47",
+        "5a3a35a3-1a95-490a-8c7b-b0d33756157d": "404ec4df-f02d-4800-bb3e-bcc2db34cb78"
+      }
+    },
+    {
+      "__guid": "039518b1-4067-4c28-969f-ff7dd4fab63d",
+      "__version": 1,
+      "Flags": 0,
+      "Name": "tv",
+      "Position": "-7.999952,120,30.00005",
+      "Rotation": "0,0,1,0.0000001947072",
+      "Scale": "0.7,0.7,0.7",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkInterpolation": true,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "a0510bb4-3ede-4bb1-9061-39b01b2c131b",
+          "__enabled": true,
+          "BodyGroups": 18446744073709551615,
+          "Health": 0,
+          "IsStatic": false,
+          "MaterialGroup": null,
+          "Model": "tv.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnPropBreak": null,
+          "OnPropTakeDamage": null,
+          "StartAsleep": false,
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "e2fc9d86-801c-45b9-bb30-1c17ae3d9214",
+          "__enabled": true,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": "tv.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelCollider",
+          "__guid": "82b169d5-23d6-4c46-95a6-6cdd38e255a1",
+          "__enabled": true,
+          "ColliderFlags": 0,
+          "Elasticity": null,
+          "Friction": null,
+          "IsTrigger": false,
+          "Model": "tv.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnObjectTriggerEnter": null,
+          "OnObjectTriggerExit": null,
+          "OnTriggerEnter": null,
+          "OnTriggerExit": null,
+          "RollingResistance": null,
+          "Static": false,
+          "Surface": null,
+          "SurfaceVelocity": "0,0,0"
+        },
+        {
+          "__type": "Sandbox.Rigidbody",
+          "__guid": "f3db558e-6b82-4a8b-a72a-9f318bff85c8",
+          "__enabled": true,
+          "AngularDamping": 0,
+          "EnableImpactDamage": true,
+          "Gravity": true,
+          "GravityScale": 1,
+          "ImpactDamage": 0,
+          "LinearDamping": 0,
+          "Locking": {
+            "X": false,
+            "Y": false,
+            "Z": false,
+            "Pitch": false,
+            "Yaw": false,
+            "Roll": false
+          },
+          "MassCenterOverride": "0,0,0",
+          "MassOverride": 0,
+          "MinImpactDamageSpeed": 500,
+          "MotionEnabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OverrideMassCenter": false,
+          "RigidbodyFlags": 0,
+          "StartAsleep": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "9a76d53f-dcf5-42b6-9bae-8b3fdc2158ac",
+      "__version": 1,
+      "__Prefab": "prefabs/entities/shelf_a.prefab",
+      "__PrefabInstancePatch": {
+        "AddedObjects": [],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "b20be5ae-1896-401d-8c8d-0e2a17db2cee"
+            },
+            "Property": "Position",
+            "Value": "7.999862,-351.9999,67.95898"
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "b20be5ae-1896-401d-8c8d-0e2a17db2cee": "9a76d53f-dcf5-42b6-9bae-8b3fdc2158ac",
+        "1c6d3294-ed1a-4079-aae9-041911c1b824": "3c281178-0a6c-4797-86fb-1ef5dc6533d2",
+        "119da54d-ae18-40bc-b091-24ac0fe340a8": "3316c8e1-7018-42c9-8a61-514d5cefb1a7",
+        "21064c36-9e83-42da-bb9f-9a24e7720333": "4b11b216-543e-4755-a0e4-81202167f592",
+        "2aa045e4-8af0-40ea-b2b4-ef4ed9c7e1b9": "058b9b25-0e98-45b2-be04-043579ec86b0"
+      }
+    },
+    {
+      "__guid": "7cd69d95-33e2-4952-b3f0-7587c13d6830",
+      "__version": 1,
+      "__Prefab": "prefabs/entities/shelf_b.prefab",
+      "__PrefabInstancePatch": {
+        "AddedObjects": [],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "812fd869-29c7-4517-a07e-4b565f66533f"
+            },
+            "Property": "Position",
+            "Value": "-0.00009969007,-256,68.04102"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "b4570e67-f7eb-49ad-9333-7182e37f3b0f"
+            },
+            "Property": "Static",
+            "Value": true
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "812fd869-29c7-4517-a07e-4b565f66533f": "7cd69d95-33e2-4952-b3f0-7587c13d6830",
+        "0acbdfcd-45cb-4a96-adf2-0543a893024f": "98f64bd5-fb46-4583-9189-c744b1dd1b10",
+        "33bff51a-11d9-44d4-8e19-8237ce1f6fa1": "91abc2ac-2afb-465b-9574-a9246950d37e",
+        "d4e5f6a7-b8c9-0123-def1-234567890123": "360c4650-957a-41ac-9f10-65ea801975be",
+        "a8e332b3-23c0-4306-8626-8823a547f43b": "941dfc46-26e9-433d-b4f1-7b71ef876d80",
+        "b4570e67-f7eb-49ad-9333-7182e37f3b0f": "63a2ac86-0134-4e8a-b00c-e0fc996ce213",
+        "9b133088-eafe-4c45-906f-5c36fa48d2f2": "f64277d4-9c43-4d74-805a-5189e60249f4"
+      }
+    }
+  ],
+  "SceneProperties": {
+    "NetworkInterpolation": true,
+    "TimeScale": 1,
+    "WantsSystemScene": true,
+    "Metadata": {},
+    "NavMesh": {
+      "Enabled": false,
+      "IncludeStaticBodies": true,
+      "IncludeKeyframedBodies": true,
+      "EditorAutoUpdate": true,
+      "AgentHeight": 64,
+      "AgentRadius": 16,
+      "AgentStepSize": 18,
+      "AgentMaxSlope": 40,
+      "ExcludedBodies": "",
+      "IncludedBodies": ""
+    }
+  },
+  "ResourceVersion": 3,
+  "Title": null,
+  "Description": null,
+  "__references": [
+    "jakx.tv#34548"
+  ],
+  "__version": 3
+}

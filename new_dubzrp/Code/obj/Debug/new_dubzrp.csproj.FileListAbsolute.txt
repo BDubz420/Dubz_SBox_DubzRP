@@ -1,0 +1,33 @@
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\new_dubzrp.csproj.AssemblyReference.cache
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\rpswa.dswa.cache.json
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\new_dubzrp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\new_dubzrp.AssemblyInfoInputs.cache
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\new_dubzrp.AssemblyInfo.cs
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\new_dubzrp.csproj.CoreCompileInputs.cache
+D:\steam\steamapps\common\sbox\.vs\output\Base Library.staticwebassets.endpoints.json
+D:\steam\steamapps\common\sbox\.vs\output\Properties\launchSettings.json
+D:\steam\steamapps\common\sbox\.vs\output\new_dubzrp.staticwebassets.endpoints.json
+D:\steam\steamapps\common\sbox\.vs\output\new_dubzrp.xml
+D:\steam\steamapps\common\sbox\.vs\output\new_dubzrp.deps.json
+D:\steam\steamapps\common\sbox\.vs\output\new_dubzrp.dll
+D:\steam\steamapps\common\sbox\.vs\output\new_dubzrp.pdb
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\rjimswa.dswa.cache.json
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\rjsmrazor.dswa.cache.json
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\rjsmcshtml.dswa.cache.json
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\scopedcss\bundle\new_dubzrp.styles.css
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\staticwebassets.build.json
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\staticwebassets.build.json.cache
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\staticwebassets.development.json
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\staticwebassets.build.endpoints.json
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\swae.build.ex.cache
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\staticwebassets\msbuild.new_dubzrp.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\staticwebassets\msbuild.new_dubzrp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\staticwebassets\msbuild.build.new_dubzrp.props
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\staticwebassets\msbuild.buildMultiTargeting.new_dubzrp.props
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\staticwebassets\msbuild.buildTransitive.new_dubzrp.props
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\staticwebassets.pack.json
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\new_dubzrp.csproj.Up2Date
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\new_dubzrp.dll
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\refint\new_dubzrp.dll
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\new_dubzrp.pdb
+C:\Users\BDubzilla\Documents\s&box projects\new_dubzrp\Code\obj\Debug\ref\new_dubzrp.dll
