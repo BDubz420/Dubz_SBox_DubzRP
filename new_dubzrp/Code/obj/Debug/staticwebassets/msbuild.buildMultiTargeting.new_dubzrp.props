@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\new_dubzrp.props" />
-</Project>

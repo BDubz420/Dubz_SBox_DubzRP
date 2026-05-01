@@ -1,9 +1,0 @@
-{
-  "profiles": {
-    "Editor": {
-      "commandName": "Executable",
-      "executablePath": "D:\\steam\\steamapps\\common\\sbox\\sbox-dev.exe",
-      "commandLineArgs": "-project \u0022c:\\users\\bdubzilla\\documents\\s\u0026box projects\\new_dubzrp\\new_dubzrp.sbproj\u0022"
-    }
-  }
-}
