@@ -1,0 +1,29 @@
+nametag {
+    width: 100%;
+    height: 100%;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgba(10, 10, 15, 0.7);
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 6px 14px;
+    backdrop-filter: blur(4px);
+}
+
+.name {
+    color: white;
+    font-family: Roboto;
+    font-size: 28px;
+    font-weight: 600;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+}
+
+.job {
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 500;
+    opacity: 0.7;
+}

@@ -1,0 +1,74 @@
+.weapon-selector {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+
+    opacity: 0;
+    transform: translateX(-50%) translateY(-10px);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    pointer-events: none;
+
+    &.visible {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+
+    .slot {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2px;
+
+        padding: 8px 14px;
+        min-width: 70px;
+        border-radius: 8px;
+
+        background: rgba(22, 22, 28, 0.85);
+        border: 1px solid rgba(255, 255, 255, 0.04);
+        backdrop-filter: blur(8px);
+
+        transition: background 0.15s, border-color 0.15s, transform 0.1s;
+
+        &.active {
+            background: rgba(108, 182, 255, 0.15);
+            border-color: rgba(108, 182, 255, 0.4);
+            transform: translateY(-4px);
+        }
+
+        .slot-number {
+            font-family: Roboto;
+            font-size: 10px;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        .slot-name {
+            font-family: Roboto;
+            font-size: 12px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.9);
+            text-align: center;
+        }
+
+        .slot-category {
+            font-family: Roboto;
+            font-size: 9px;
+            color: rgba(255, 255, 255, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        &.active .slot-number {
+            color: #6CB6FF;
+        }
+
+        &.active .slot-name {
+            color: #6CB6FF;
+        }
+    }
+}
