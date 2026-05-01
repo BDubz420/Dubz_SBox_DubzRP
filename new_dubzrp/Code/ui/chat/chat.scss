@@ -1,0 +1,84 @@
+.chat-panel {
+    position: absolute;
+    bottom: 120px;
+    left: 16px;
+    width: 420px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    font-family: Roboto;
+    transition: opacity 0.3s ease;
+
+    &.faded {
+        opacity: 0.15;
+    }
+
+    &.open {
+        opacity: 1;
+    }
+
+    .message-list {
+        max-height: 260px;
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+
+        padding: 8px;
+        background: rgba(10, 10, 15, 0.5);
+        border-radius: 8px 8px 0 0;
+    }
+
+    .message {
+        display: flex;
+        gap: 6px;
+        padding: 2px 0;
+
+        .sender {
+            font-size: 13px;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .text {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.85);
+            word-wrap: break-word;
+        }
+
+        &.system .text {
+            font-style: italic;
+            font-size: 12px;
+        }
+    }
+
+    .input-row {
+        display: none;
+        padding: 0;
+    }
+
+    &.open .input-row {
+        display: flex;
+    }
+
+    .input {
+        flex-grow: 1;
+        padding: 8px 12px;
+
+        background: rgba(22, 22, 28, 0.95);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 0 0 8px 8px;
+
+        font-family: Roboto;
+        font-size: 13px;
+        color: white;
+
+        &:focus {
+            border-color: rgba(108, 182, 255, 0.4);
+        }
+    }
+}

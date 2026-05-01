@@ -1,0 +1,85 @@
+.hud-float {
+    position: absolute;
+    bottom: 28px;
+    left: 28px;
+
+    font-family: Roboto;
+    color: white;
+
+    .root {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        padding: 12px 16px;
+        border-radius: 10px;
+        background: rgba(16, 16, 22, 0.75);
+        border: 1px solid rgba(255, 255, 255, 0.04);
+        backdrop-filter: blur(12px);
+    }
+
+    .player {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+
+        .name {
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .job {
+            font-size: 12px;
+            opacity: 0.5;
+            padding: 2px 8px;
+            border-radius: 4px;
+            background: rgba(255, 255, 255, 0.06);
+        }
+    }
+
+    .bars {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .bar {
+        width: 160px;
+        height: 4px;
+        background: rgba(255, 255, 255, 0.06);
+        border-radius: 2px;
+        overflow: hidden;
+
+        .fill {
+            height: 100%;
+            width: 50%;
+            border-radius: 2px;
+            transition: width 0.3s ease;
+        }
+
+        &.hp .fill {
+            background: linear-gradient(90deg, #ef4444, #f87171);
+        }
+
+        &.ap .fill {
+            background: linear-gradient(90deg, #3b82f6, #6cb6ff);
+        }
+    }
+
+    .economy {
+        display: flex;
+        gap: 14px;
+        align-items: baseline;
+
+        .money {
+            font-size: 15px;
+            font-weight: 700;
+            color: #4ADE80;
+        }
+
+        .salary {
+            font-size: 11px;
+            opacity: 0.4;
+        }
+    }
+}
